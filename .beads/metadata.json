@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "zoetrope",
+  "project_id": "09d840ab-f84d-40b2-84af-375644f4753a"
+}
