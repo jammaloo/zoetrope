@@ -3,6 +3,8 @@
 A static, phone-first optical toy. Spin the phone face-up on a stable phone spinner, or turn the disc with a mouse, touch, or the arrow keys. In **Try virtual spin**, flick the disc or press **Give it a spin** for a simulated turn with friction. The normal sensor experience never plays on a timer.
 
 ## Run and deploy
+[Open the GitHub Pages site](https://jammaloo.github.io/zoetrope/).
+
 
 ```sh
 python3 -m http.server 8000
